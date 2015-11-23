@@ -1,3 +1,5 @@
 # Welcome to the hello wiki!
 
-`int main() { printf("hello\n"); }`
+`c
+int main() { printf("hello\n"); }
+`
