@@ -1,3 +1,3 @@
-Welcome to the hello wiki!
+# Welcome to the hello wiki!
 
 `int main() { printf("hello\n"); }`
